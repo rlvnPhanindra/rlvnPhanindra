@@ -4,6 +4,13 @@
     <img src="./assets/hero-3d-glass.svg" width="100%" alt="Lajwanth V N P Ravuri — 3D Glassmorphism Developer Banner" />
   </a>
 
+  <br/>
+
+  <!-- Animated Monospace Typing Intro Under Name -->
+  <a href="https://lajwanthportofolio.web.app">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2400&pause=900&color=2DD4BF&center=true&vCenter=true&width=640&lines=From+Andhra+Pradesh%2C+India;B.Tech+IT+%E2%80%9927+%40+LBRCE+%C2%B7+CGPA+8.82;NIT+Calicut+Research+Intern+%E2%80%9926;Building+EDGE-VISION+%26+InterviewVault" alt="Typing Bio" />
+  </a>
+
   <br/><br/>
 
   <!-- Compact Small Social Pills (22px height) -->
