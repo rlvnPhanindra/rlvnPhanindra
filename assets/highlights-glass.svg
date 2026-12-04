@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 198" width="960" height="198" role="img" aria-label="Featured Research &amp; Engineering Glassmorphism Cards">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111a30" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#090f1e" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="rimTeal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="rimViolet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="rimBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0.25"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-8%" y="-10%" width="116%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#020617" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+
+  <rect width="960" height="198" fill="transparent"/>
+
+  <!-- Card 1: NIT Calicut Research -->
+  <g transform="translate(8, 8)" filter="url(#cardShadow)">
+    <rect width="302" height="178" rx="16" fill="url(#cardBg)" stroke="url(#rimTeal)" stroke-width="1.2"/>
+    <line x1="18" y1="1" x2="284" y2="1" stroke="#ffffff" stroke-opacity="0.22"/>
+    <rect x="18" y="18" width="166" height="22" rx="11" fill="#0d292d" stroke="#2dd4bf" stroke-opacity="0.4"/>
+    <text x="29" y="32.5" fill="#5eead4" font-family="ui-monospace, monospace" font-size="10" font-weight="600">RESEARCH INTERN • SIP260235</text>
+    <text x="18" y="64" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="17" font-weight="700">NIT Calicut (CSE)</text>
+    <text x="18" y="86" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12">Lightweight CLASC authentication</text>
+    <text x="18" y="103" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12">for VANETs + 8 adversarial tests &amp;</text>
+    <text x="18" y="120" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12">OMNeT++ / Veins / SUMO sims.</text>
+    <rect x="18" y="138" width="58" height="22" rx="6" fill="#172542"/><text x="27" y="152.5" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10">C++20</text>
+    <rect x="82" y="138" width="90" height="22" rx="6" fill="#172542"/><text x="90" y="152.5" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10">MIRACL Core</text>
+    <rect x="178" y="138" width="66" height="22" rx="6" fill="#172542"/><text x="187" y="152.5" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10">SHA-256</text>
+  </g>
+
+  <!-- Card 2: EDGE-VISION -->
+  <g transform="translate(329, 8)" filter="url(#cardShadow)">
+    <rect width="302" height="178" rx="16" fill="url(#cardBg)" stroke="url(#rimViolet)" stroke-width="1.2"/>
+    <line x1="18" y1="1" x2="284" y2="1" stroke="#ffffff" stroke-opacity="0.22"/>
+    <rect x="18" y="18" width="154" height="22" rx="11" fill="#251640" stroke="#c084fc" stroke-opacity="0.45"/>
+    <text x="29" y="32.5" fill="#e9d5ff" font-family="ui-monospace, monospace" font-size="10" font-weight="600">PRIVATE REPO • EDGE AI</text>
+    <text x="18" y="64" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="17" font-weight="700">EDGE-VISION</text>
+    <text x="18" y="86" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12">Court-admissible surveillance</text>
+    <text x="18" y="103" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12">pipeline: YOLOv8n edge detect,</text>
+    <text x="18" y="120" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12">Merkle seal, EVM &amp; BSA Sec 63 PDF.</text>
+    <rect x="18" y="138" width="66" height="22" rx="6" fill="#172542"/><text x="26" y="152.5" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10">YOLOv8n</text>
+    <rect x="90" y="138" width="72" height="22" rx="6" fill="#172542"/><text x="98" y="152.5" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10">Solidity</text>
+    <rect x="168" y="138" width="66" height="22" rx="6" fill="#172542"/><text x="177" y="152.5" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10">FastAPI</text>
+  </g>
+
+  <!-- Card 3: InterviewVault -->
+  <g transform="translate(650, 8)" filter="url(#cardShadow)">
+    <rect width="302" height="178" rx="16" fill="url(#cardBg)" stroke="url(#rimBlue)" stroke-width="1.2"/>
+    <line x1="18" y1="1" x2="284" y2="1" stroke="#ffffff" stroke-opacity="0.22"/>
+    <rect x="18" y="18" width="166" height="22" rx="11" fill="#0f253d" stroke="#38bdf8" stroke-opacity="0.45"/>
+    <text x="29" y="32.5" fill="#7dd3fc" font-family="ui-monospace, monospace" font-size="10" font-weight="600">PRIVATE REPO • AI + MCP</text>
+    <text x="18" y="64" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="17" font-weight="700">InterviewVault</text>
+    <text x="18" y="86" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12">Structured prep corpus, local</text>
+    <text x="18" y="103" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12">pdf.js parsing, typed Gemini 2.5</text>
+    <text x="18" y="120" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12">Zod plans &amp; MCP server access.</text>
+    <rect x="18" y="138" width="84" height="22" rx="6" fill="#172542"/><text x="26" y="152.5" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10">PostgreSQL</text>
+    <rect x="108" y="138" width="70" height="22" rx="6" fill="#172542"/><text x="116" y="152.5" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10">Gemini</text>
+    <rect x="184" y="138" width="52" height="22" rx="6" fill="#172542"/><text x="195" y="152.5" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10">MCP</text>
+  </g>
+</svg>

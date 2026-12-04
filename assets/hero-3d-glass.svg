@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320" role="img" aria-label="Lajwanth V N P Ravuri — 3D Glassmorphism Developer Banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="50%" stop-color="#091021"/>
+      <stop offset="100%" stop-color="#070c18"/>
+    </linearGradient>
+
+    <radialGradient id="aura1" cx="18%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="aura2" cx="82%" cy="55%" r="44%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="aura3" cx="65%" cy="15%" r="36%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="glassFill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111a30" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#0a1020" stop-opacity="0.62"/>
+    </linearGradient>
+
+    <linearGradient id="glassRim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.34"/>
+      <stop offset="45%" stop-color="#2dd4bf" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.25"/>
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="55%" stop-color="#99f6e4"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+
+    <linearGradient id="facetLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5eead4" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="facetMid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#1d4ed8" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="facetDark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f766e" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#312e81" stop-opacity="0.68"/>
+    </linearGradient>
+
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#020617" flood-opacity="0.65"/>
+    </filter>
+
+    <style>
+      .floatSlow { animation: floatY 5.5s ease-in-out infinite; }
+      .pulseNode { animation: pulse 2.8s ease-in-out infinite; }
+      @keyframes floatY {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-7px); }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.95; }
+        50% { opacity: 0.45; }
+      }
+    </style>
+  </defs>
+
+  <!-- Base Canvas + Ambient Mesh + Grid -->
+  <rect width="960" height="320" rx="22" fill="url(#bg)"/>
+  <rect width="960" height="320" rx="22" fill="url(#grid)"/>
+  <rect width="960" height="320" rx="22" fill="url(#aura1)"/>
+  <rect width="960" height="320" rx="22" fill="url(#aura2)"/>
+  <rect width="960" height="320" rx="22" fill="url(#aura3)"/>
+
+  <!-- Main Translucent Glass Card -->
+  <rect x="26" y="24" width="908" height="272" rx="20" fill="url(#glassFill)" stroke="url(#glassRim)" stroke-width="1.3" filter="url(#softShadow)"/>
+  <!-- Inner Top Specular Highlight -->
+  <line x1="50" y1="25.5" x2="910" y2="25.5" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1"/>
+
+  <!-- Left Content Column -->
+  <!-- Status Pill -->
+  <rect x="54" y="48" width="356" height="28" rx="14" fill="#0d292d" fill-opacity="0.82" stroke="#2dd4bf" stroke-opacity="0.45" stroke-width="1"/>
+  <circle cx="71" cy="62" r="4" fill="#2dd4bf" class="pulseNode"/>
+  <text x="83" y="66" fill="#5eead4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="0.6">B.TECH IT ’27  •  NIT CALICUT RESEARCH INTERN</text>
+
+  <!-- Title & Role -->
+  <text x="54" y="122" fill="url(#titleGrad)" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="38" font-weight="800" letter-spacing="-0.8">Lajwanth V N P Ravuri</text>
+  <text x="54" y="152" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14.5" font-weight="600" letter-spacing="0.4">Software Developer  ·  Full-Stack, Applied AI &amp; Cryptography</text>
+
+  <!-- Summary Lines -->
+  <text x="54" y="186" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="13.5">Engineering resilient backends, forensic AI pipelines (EDGE-VISION),</text>
+  <text x="54" y="206" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="13.5">structured LLM apps (InterviewVault) &amp; VANET security in C++20.</text>
+
+  <!-- Mini Glass Telemetry Chips -->
+  <g transform="translate(54, 228)">
+    <rect x="0" y="0" width="112" height="44" rx="10" fill="#131e36" fill-opacity="0.78" stroke="#ffffff" stroke-opacity="0.14"/>
+    <text x="14" y="19" fill="#2dd4bf" font-family="system-ui, sans-serif" font-size="15" font-weight="700">8.82</text>
+    <text x="14" y="34" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="10.5">B.Tech IT CGPA</text>
+
+    <rect x="124" y="0" width="124" height="44" rx="10" fill="#131e36" fill-opacity="0.78" stroke="#ffffff" stroke-opacity="0.14"/>
+    <text x="138" y="19" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="15" font-weight="700">3 Internships</text>
+    <text x="138" y="34" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="10.5">NIT Calicut · IoT · UI/UX</text>
+
+    <rect x="260" y="0" width="136" height="44" rx="10" fill="#131e36" fill-opacity="0.78" stroke="#ffffff" stroke-opacity="0.14"/>
+    <text x="274" y="19" fill="#a5b4fc" font-family="system-ui, sans-serif" font-size="15" font-weight="700">AWS + OCI</text>
+    <text x="274" y="34" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="10.5">Cloud &amp; GenAI Certified</text>
+  </g>
+
+  <!-- Right Side: 3D Isometric Crystal Core + Orbital Gyroscope Rings -->
+  <g transform="translate(755, 160)" class="floatSlow">
+    <!-- Subtle Halo Backdrop -->
+    <circle cx="0" cy="0" r="102" fill="#2dd4bf" fill-opacity="0.06"/>
+
+    <!-- Back Half of Orbital Gyroscope Rings -->
+    <ellipse cx="0" cy="0" rx="106" ry="34" transform="rotate(-24)" fill="none" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.6"/>
+    <ellipse cx="0" cy="0" rx="94" ry="30" transform="rotate(32)" fill="none" stroke="#2dd4bf" stroke-opacity="0.4" stroke-width="1.5"/>
+
+    <!-- 3D Faceted Octahedron / Crystal Core -->
+    <g filter="url(#glow)">
+      <!-- Top-Left Bright Facet -->
+      <polygon points="0,-64 -52,-6 0,8" fill="url(#facetLight)" stroke="#99f6e4" stroke-opacity="0.65" stroke-width="1"/>
+      <!-- Top-Right Mid Facet -->
+      <polygon points="0,-64 52,-6 0,8" fill="url(#facetMid)" stroke="#7dd3fc" stroke-opacity="0.6" stroke-width="1"/>
+      <!-- Bottom-Left Shadow Facet -->
+      <polygon points="-52,-6 0,64 0,8" fill="url(#facetMid)" stroke="#5eead4" stroke-opacity="0.45" stroke-width="1"/>
+      <!-- Bottom-Right Deep Facet -->
+      <polygon points="52,-6 0,64 0,8" fill="url(#facetDark)" stroke="#818cf8" stroke-opacity="0.55" stroke-width="1"/>
+      <!-- Inner Highlight Line -->
+      <line x1="0" y1="-64" x2="0" y2="64" stroke="#ffffff" stroke-opacity="0.42" stroke-width="1"/>
+      <line x1="-52" y1="-6" x2="52" y2="-6" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
+    </g>
+
+    <!-- Front Specular Orbital Arcs & Satellites -->
+    <path d="M -106,0 A 106,34 0 0,0 106,0" transform="rotate(-24)" fill="none" stroke="#38bdf8" stroke-opacity="0.88" stroke-width="2"/>
+    <path d="M -94,0 A 94,30 0 0,0 94,0" transform="rotate(32)" fill="none" stroke="#2dd4bf" stroke-opacity="0.88" stroke-width="2"/>
+
+    <circle cx="94" cy="-38" r="4.5" fill="#5eead4" filter="url(#glow)" class="pulseNode"/>
+    <circle cx="-86" cy="36" r="4" fill="#38bdf8" filter="url(#glow)"/>
+    <circle cx="18" cy="-86" r="3.5" fill="#a5b4fc"/>
+
+    <!-- Floating Mini Glass Code Badges -->
+    <g transform="translate(-134, -84)">
+      <rect width="74" height="24" rx="8" fill="#0f172a" fill-opacity="0.88" stroke="#2dd4bf" stroke-opacity="0.45"/>
+      <text x="12" y="16" fill="#5eead4" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">YOLOv8n</text>
+    </g>
+    <g transform="translate(56, 58)">
+      <rect width="68" height="24" rx="8" fill="#0f172a" fill-opacity="0.88" stroke="#818cf8" stroke-opacity="0.45"/>
+      <text x="12" y="16" fill="#c7d2fe" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">C++20</text>
+    </g>
+  </g>
+</svg>
